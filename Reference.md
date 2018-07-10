@@ -4,5 +4,9 @@
 General Reinforcement Learning Algorithm](https://arxiv.org/pdf/1712.01815.pdf)
 
 
+### MCTS
+* [A Survey of Monte Carlo Tree Search Methods](http://mcts.ai/pubs/mcts-survey-master.pdf)
+
+
 ### Dependency
 * [python-chess](https://github.com/niklasf/python-chess)
